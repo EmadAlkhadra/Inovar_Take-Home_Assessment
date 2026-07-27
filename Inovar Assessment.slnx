@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="Inovar Assessment.Tests/Inovar Assessment.Tests.csproj" />
   <Project Path="Inovar Assessment/Inovar Assessment.csproj" />
 </Solution>
